@@ -4,6 +4,26 @@ Selecione um tema na página inicial ou navegue pelos títulos abaixo.
 
 ## Fundamentos, alcance e limites da teoria computacional da mente
 
+- [Observer relativity and the incompatibility between enactivism and computationalism](publications/b4f81ed5e4324a194397.md)
+
+- [A polyconvex transversely\-isotropic invariant\-based formulation for electro\-mechanics: Stability, minimisers and computational implementation](publications/fa9b56228f3b7cb27809.md)
+
+- [A Simplicity Criterion for Physical Computation](publications/e8a85d2acf0c9505bb10.md)
+
+- [Ubiquity symposium &\#x27;What is computation?&\#x27;: Opening statement](publications/cf172aa67241c2a6670e.md)
+
+- [Physical Computation as Dynamics of Form that Glues Everything Together](publications/b7c0fff91ec3fe4194f3.md)
+
+- [Medium Independence and the Failure of the Mechanistic Account of Computation](publications/aff44f6d5e418a4aae41.md)
+
+- [Hume’s Conception of the Mind as an Instance of a Cognitive Architecture?](publications/60c11b745c9d2dbcf8e9.md)
+
+- [The Study on the Language of Thought and Semantic Load in Mental Representation](publications/4e9b402c24535f227e23.md)
+
+- [III—Intentionality and the Language of Thought](publications/25353550efccd08982ec.md)
+
+- [CoCoMo: Computational Consciousness Modeling for Generative and Ethical AI](publications/a7d8765c91f03ffc0a64.md)
+
 - [Symbol Grounding in Computational Systems: A Paradox of Intentions](publications/6f719464ab8f7c296114.md)
 
 - [On Computational Mechanisms for Shared Intentionality, and Speculation on Rationality and Consciousness](publications/ed9d7dfe671354d9d4a9.md)
