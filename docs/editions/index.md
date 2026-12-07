@@ -1,5 +1,7 @@
 # Edições semanais
 
+- [Phillater — 2026-12-07](2026-12-07.md) — 10 artigos selecionados
+
 - [Phillater — 2026-11-30](2026-11-30.md) — 10 artigos selecionados
 
 - [Phillater — 2026-11-23](2026-11-23.md) — 10 artigos selecionados

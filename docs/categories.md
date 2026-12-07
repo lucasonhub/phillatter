@@ -4,6 +4,26 @@ Selecione um tema na página inicial ou navegue pelos títulos abaixo.
 
 ## Fundamentos, alcance e limites da teoria computacional da mente
 
+- [The scope and limits of a mechanistic view of computational explanation](publications/de7de87c23bb72c271ba.md)
+
+- [Human attachment as a multi\-dimensional control system: A computational implementation](publications/c8fe3f8f8e49b6d4402d.md)
+
+- [Vertical\-horizontal distinction in resolving the abstraction, hierarchy, and generality problems of the mechanistic account of physical computation](publications/c3893ca3d3bed056e0ec.md)
+
+- [Symbols and Computation A Critique of the Computational Theory of Mind](publications/9b2e9a499bc007b666a4.md)
+
+- [On Epistemically Useful Physical Computation](publications/393735a23f374f4df18f.md)
+
+- [On Structure Sensitivity about Language of Thought and the &quot;Train Metaphor&quot;](publications/1163d8f1825ce1f28acd.md)
+
+- [Wittgenstein and Embodied Cognition: A Critique of the Language of Thought](publications/019977141e6c2a3948c0.md)
+
+- [The Causal Relevance of Content to Computation](publications/a1bb35c8c2b6a4791ea3.md)
+
+- [Intrinsic Computational Functionalism and Simulated Consciousness](publications/be3e819092126e5edba8.md)
+
+- [From Smart Sensing to Consciousness: An info\-structural model of computational consciousness for non\-interacting agents](publications/64f36569617e8fb2dc74.md)
+
 - [Observer relativity and the incompatibility between enactivism and computationalism](publications/b4f81ed5e4324a194397.md)
 
 - [A polyconvex transversely\-isotropic invariant\-based formulation for electro\-mechanics: Stability, minimisers and computational implementation](publications/fa9b56228f3b7cb27809.md)
